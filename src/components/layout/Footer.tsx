@@ -27,10 +27,10 @@ export function Footer() {
 
           <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
             <a
-              href="mailto:ishikashrivastav@gmail.com"
+              href="mailto:iishikashrivastav@gmail.com"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#890149] text-[#F3F3E7] font-semibold uppercase tracking-wider text-sm hover:bg-[#6B0139] transition-all shadow-lg active:scale-95 focus-visible:outline-[#F3F3E7]"
             >
-              <span>ishikashrivastav@gmail.com</span>
+              <span>iishikashrivastav@gmail.com</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
