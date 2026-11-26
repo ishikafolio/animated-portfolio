@@ -17,7 +17,7 @@ export default function ContactSection() {
  return <section id="contact" className="studio-section contact-studio" aria-labelledby="contact-title">
   <div><p className="studio-eyebrow">An idea starts with a conversation</p><h2 id="contact-title">Let’s make<br />something<br /><em>feel right.</em></h2>
     <p>Have a brand to build, a product to untangle or packaging to bring to life? Tell me what you have in mind.</p>
-    <a className="contact-email" href="mailto:ishikashrivastav@gmail.com" data-character-mood="Happy">ishikashrivastav@gmail.com <ArrowUpRight size={18} /></a>
+    <a className="contact-email" href="mailto:iishikashrivastav@gmail.com" data-character-mood="Happy">iishikashrivastav@gmail.com <ArrowUpRight size={18} /></a>
     <a className="text-action" href="tel:+917777958649">+91 77779 58649 ↗</a><p className="studio-small">Based in India / Open to remote collaboration</p>
   </div>
   <div className="contact-card">{prepared ? <div className="prepared-brief">
